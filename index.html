@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ukaž se webem — tvorba webů pro živnostníky | Veronika Kežlínková</title>
+  <meta name="description" content="Tvorba webů pro živnostníky, malé firmy a srdcové projekty. Webová vizitka od 8 000 Kč. Veronika Kežlínková, Česká republika." />
+  <link rel="canonical" href="https://ukazsewebem.cz/" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="ukaž se webem — Veronika Kežlínková" />
+  <meta property="og:description" content="Tvorba webů pro živnostníky, malé firmy a srdcové projekty. Webová vizitka od 8 000 Kč." />
+  <meta property="og:url" content="https://ukazsewebem.cz/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="cs_CZ" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400;1,700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- JSON-LD Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "ukaž se webem",
+    "description": "Tvorba webů pro živnostníky, malé firmy a srdcové projekty",
+    "url": "https://ukazsewebem.cz",
+    "telephone": "+420724267948",
+    "email": "veronika@ukazsewebem.cz",
+    "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "CZ",
+      "addressLocality": "Malínky"
+    },
+    "founder": {
+      "@type": "Person",
+      "name": "Veronika Kežlínková",
+      "jobTitle": "Webový designér"
+    },
+    "areaServed": { "@type": "Country", "name": "Česká republika" },
+    "priceRange": "8000–30000 CZK"
+  }
+  </script>
+</head>
+
+<body>
+
+  <!-- ═══════════════════════════════════════════ NAVIGACE ═══ -->
+  <header class="nav" id="nav" role="banner">
+    <div class="nav__inner container">
+      <a href="#" class="nav__logo" aria-label="ukaž se webem — domů">
+        ukaž se webem
+      </a>
+
+      <nav class="nav__links" aria-label="Hlavní navigace">
+        <a href="#ukazky" class="nav__link">Ukázky</a>
+        <a href="#sluzby" class="nav__link">Služby</a>
+        <a href="#o-mne" class="nav__link">O mně</a>
+        <a href="#kontakt" class="nav__link">Kontakt</a>
+      </nav>
+
+      <a href="#kontakt" class="btn btn--amber nav__cta">Napsat mi</a>
+
+      <button class="nav__hamburger" aria-label="Otevřít menu" aria-expanded="false" aria-controls="nav-overlay">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <!-- Mobile overlay -->
+    <div class="nav__overlay" id="nav-overlay" aria-hidden="true">
+      <nav aria-label="Mobilní navigace">
+        <a href="#ukazky" class="nav__overlay-link">Ukázky</a>
+        <a href="#sluzby" class="nav__overlay-link">Služby</a>
+        <a href="#o-mne" class="nav__overlay-link">O mně</a>
+        <a href="#kontakt" class="nav__overlay-link">Kontakt</a>
+      </nav>
+      <a href="#kontakt" class="btn btn--amber nav__overlay-cta">Napsat mi</a>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ═══════════════════════════════════════════ HERO ═══ -->
+    <section class="hero" aria-label="Úvod">
+      <div class="hero__inner container">
+        <div class="hero__text">
+          <p class="hero__eyebrow">tvorba webů · česká republika</p>
+          <h1 class="hero__heading">
+            Ukaž se světu,<br>
+            <em>ukaž se webem</em>
+          </h1>
+          <ul class="hero__subtitle">
+            <li>živnostníci</li>
+            <li>malé firmy</li>
+            <li>vaše srdcové projekty</li>
+            <li>prodejní stránky</li>
+          </ul>
+<div class="hero__actions">
+            <a href="#ukazky" class="btn btn--outline">Prohlédnout ukázky</a>
+            <a href="#kontakt" class="btn btn--amber">Napsat mi&nbsp;→</a>
+          </div>
+        </div>
+
+        <div class="hero__visual" aria-hidden="true">
+          <div class="hero__photo-wrap">
+            <img src="img/veronika.webp" alt="Veronika Kežlínková" class="hero__photo" />
+            <div class="hero__badge">
+              <span class="hero__badge-dot"></span>
+              Dostupná pro nové projekty
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════ UKÁZKY ═══ -->
+    <section class="portfolio" id="ukazky" aria-label="Ukázky prací">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">ukázky</span>
+          <h2 class="section-title">Weby, které jsem vytvořila</h2>
+        </div>
+
+        <div class="portfolio__filters reveal" role="group" aria-label="Filtrovat ukázky">
+          <button class="filter-btn filter-btn--active" data-filter="vse" aria-pressed="true">Vše</button>
+          <button class="filter-btn" data-filter="vizitka" aria-pressed="false">Webová vizitka</button>
+<button class="filter-btn" data-filter="klasicky" aria-pressed="false">Klasický web</button>
+          <button class="filter-btn" data-filter="prodejni" aria-pressed="false">Prodejní web</button>
+          <button class="filter-btn" data-filter="vyvoj" aria-pressed="false">Vývoj podle grafického zadání</button>
+        </div>
+
+        <div class="portfolio__grid">
+
+          <article class="portfolio__card reveal" data-category="klasicky">
+            <a href="https://makeupmartina.cz/" target="_blank" rel="noopener" class="portfolio__card-link" aria-label="Zobrazit web makeupmartina.cz">
+              <div class="portfolio__thumbnail">
+                <img src="img/portfolio/makeupmartina_mockup.webp" alt="tilia-bucovice.cz" loading="lazy" />
+                <div class="portfolio__labels">
+                  <span class="portfolio__label">kosmetička a makeup artist</span>
+                </div>
+              </div>
+            </a>
+          </article>
+
+          <article class="portfolio__card reveal" data-category="vizitka">
+            <a href="https://tilia-bucovice.cz/" target="_blank" rel="noopener" class="portfolio__card-link" aria-label="Zobrazit web tilia-bucovice.cz">
+              <div class="portfolio__thumbnail">
+                <img src="img/portfolio/lekarna_tilia_mockup.webp" alt="makeupmartina.cz" loading="lazy" />
+                <div class="portfolio__labels">
+                  <span class="portfolio__label">lékárna</span>
+                  <span class="portfolio__label">wordpress</span>
+                </div>
+              </div>
+            </a>
+          </article>
+
+          <article class="portfolio__card reveal" data-category="vizitka">
+            <a href="http://terezahribova.cz/" target="_blank" rel="noopener" class="portfolio__card-link" aria-label="Zobrazit web terezahribova.cz">
+              <div class="portfolio__thumbnail">
+                <img src="img/portfolio/koucka_mockup.webp" alt="sibalka.cz" loading="lazy" />
+                <div class="portfolio__labels">
+                  <span class="portfolio__label">koučka</span>
+                  <span class="portfolio__label">wordpress</span>
+                </div>
+              </div>
+            </a>
+          </article>
+
+          <article class="portfolio__card reveal" data-category="vizitka">
+            <a href="http://bcabeauty.com/" target="_blank" rel="noopener" class="portfolio__card-link" aria-label="Zobrazit web bcabeauty.com">
+              <div class="portfolio__thumbnail">
+                <img src="img/portfolio/bca_beauty_mockup.webp" alt="bcabeauty.com" loading="lazy" />
+                <div class="portfolio__labels">
+                  <span class="portfolio__label">akademie</span>
+                  <div class="portfolio__labels-group">
+                    <span class="portfolio__label">wordpress</span>
+                    <span class="portfolio__label">blog</span>
+                  </div>
+                </div>
+              </div>
+            </a>
+          </article>
+
+          <article class="portfolio__card reveal" data-category="vizitka">
+            <a href="https://bezstarostneucto.cz/" target="_blank" rel="noopener" class="portfolio__card-link" aria-label="Zobrazit web bezstarostneucto.cz">
+              <div class="portfolio__thumbnail">
+                <img src="img/portfolio/bezstarostne_ucto_mockup.webp" alt="bezstarostneucto.cz" loading="lazy" />
+                <div class="portfolio__labels">
+                  <span class="portfolio__label">účetní</span>
+                  <div class="portfolio__labels-group">
+                    <span class="portfolio__label">wordpress</span>
+                    <span class="portfolio__label">blog</span>
+                  </div>
+                </div>
+              </div>
+            </a>
+          </article>
+
+          <article class="portfolio__card reveal" data-category="vizitka">
+            <a href="https://veterina-kubinova.cz/" target="_blank" rel="noopener" class="portfolio__card-link" aria-label="Zobrazit web veterina-kubinova.cz">
+              <div class="portfolio__thumbnail">
+                <img src="img/portfolio/veterina_mockup.webp" alt="veterina" loading="lazy" />
+                <div class="portfolio__labels">
+                  <span class="portfolio__label">veterina</span>
+                  <span class="portfolio__label">wordpress</span>
+                </div>
+              </div>
+            </a>
+          </article>
+
+          <article class="portfolio__card reveal" data-category="prodejni">
+            <a href="https://sibalka.cz/" target="_blank" rel="noopener" class="portfolio__card-link" aria-label="Zobrazit web sibalka.cz">
+              <div class="portfolio__thumbnail">
+                <img src="img/portfolio/sibalka_mockup.webp" alt="sibalka" loading="lazy" />
+                <div class="portfolio__labels">
+                  <span class="portfolio__label">markeťačka</span>
+                  <span class="portfolio__label">wordpress</span>
+                </div>
+              </div>
+            </a>
+          </article>
+
+          <article class="portfolio__card reveal" data-category="vizitka">
+            <a href="https://hlasznacky.cz/" target="_blank" rel="noopener" class="portfolio__card-link" aria-label="Zobrazit web hlasznacky.cz">
+              <div class="portfolio__thumbnail">
+                <img src="img/portfolio/hlasznacky_mockup.webp" alt="hlasznacky" loading="lazy" />
+                <div class="portfolio__labels">
+                  <span class="portfolio__label">marketačka</span>
+                  <span class="portfolio__label">wordpress</span>
+                </div>
+              </div>
+            </a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════ SLUŽBY ═══ -->
+    <section class="sluzby" id="sluzby" aria-label="Služby a ceník">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">služby</span>
+          <h2 class="section-title">Co pro vás udělám</h2>
+          <p class="section-intro">Weby, které vás zákazníci najdou — bez placené reklamy.</p>
+        </div>
+
+        <div class="sluzby__grid">
+
+          <!-- Card 1 — Startovací web -->
+          <article class="sluzby__card sluzby__card--primary reveal" aria-label="Služba: Startovací web">
+            <div class="sluzby__card-top">
+              <span class="sluzby__tag sluzby__tag--featured">Oblíbené</span>
+              <h3 class="sluzby__name">Startovací web</h3>
+              <p class="sluzby__price">od 8 000&nbsp;Kč</p>
+            </div>
+            <p class="sluzby__desc">Web, který vás dostane online rychle a bez zbytečných nákladů. Ideální pro začínající podnikatele a lokální živnostníky.</p>
+            <ul class="sluzby__list" aria-label="Co zahrnuje startovací web">
+              <li>Webová vizitka nebo jednostránkový web</li>
+              <li>WordPress nebo statická stránka</li>
+              <li>Základní SEO v ceně</li>
+            </ul>
+            <a href="#kontakt" class="sluzby__link">Napsat o startovací web&nbsp;→</a>
+          </article>
+
+          <!-- Card 2 — Propracovaný web s UX -->
+          <article class="sluzby__card reveal" aria-label="Služba: Propracovaný web s UX">
+            <div class="sluzby__card-top">
+              <h3 class="sluzby__name">Propracovaný web s UX</h3>
+              <p class="sluzby__price">od 25 000&nbsp;Kč</p>
+            </div>
+            <p class="sluzby__desc">Vícestránkový web navržený s důrazem na uživatelský zážitek a konverze. Spolupracuji s UX designérem.</p>
+            <ul class="sluzby__list" aria-label="Co zahrnuje propracovaný web">
+              <li>UX analýza a návrh struktury</li>
+              <li>Responzivní design na míru</li>
+              <li>Pokročilé SEO a analytika</li>
+            </ul>
+            <a href="#kontakt" class="sluzby__link">Napsat o propracovaný web&nbsp;→</a>
+          </article>
+
+        </div>
+
+        <!-- Add-on strip -->
+        <div class="sluzby__addon reveal" aria-label="Doplněk: Lokální dohledatelnost">
+          <div class="sluzby__addon-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="currentColor"/>
+            </svg>
+          </div>
+          <div class="sluzby__addon-content">
+            <div class="sluzby__addon-header">
+              <h3 class="sluzby__addon-title">Lokální dohledatelnost</h3>
+              <span class="sluzby__addon-tag">Doplněk</span>
+            </div>
+            <p class="sluzby__addon-text">Chcete, aby vás zákazníci ve vašem městě našli na Googlu a Seznamu? Přidám vás do Google&nbsp;Firem a Seznam&nbsp;Firem. <strong>Stačí potvrdit ověřovací kód — zbytek udělám za vás.</strong> Základní SEO je součástí každého webu.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════ O MNĚ ═══ -->
+    <section class="about" id="o-mne" aria-label="O mně — Veronika Kežlínková">
+      <div class="container">
+        <div class="about__inner">
+
+          <div class="about__visual reveal">
+            <div class="about__photo-wrap">
+              <div class="about__photo-placeholder" aria-label="Fotografie Veroniky Kežlínkové">
+                <span class="about__initials">VK</span>
+              </div>
+              <div class="about__availability">
+                <span class="about__avail-dot" aria-hidden="true"></span>
+                Dostupná pro nové projekty
+              </div>
+            </div>
+          </div>
+
+          <div class="about__content reveal">
+            <span class="section-label">o mně</span>
+            <h2 class="section-title">Jsem Veronika</h2>
+
+            <blockquote class="about__quote">
+              „Kvalitní produkt nemůže být jen krásný&nbsp;— musí být hlavně funkční."
+            </blockquote>
+
+            <p>Spojuju v sobě designérku a ajťačku — vystudovala jsem průmyslový design a zároveň mě vždycky lákalo IT. Ale to nejdůležitější na mojí práci nejsou weby. Jsou to lidé, kteří je potřebují.</p>
+            <p>Specializuji se na ženy i muže, kteří se bojí technikalií a IT názvosloví. Každý projekt vysvětluju lidsky, pečlivě naslouchám a dbám na detaily.</p>
+            <p>U větších projektů spolupracuji s týmem externistů. Klientům to říkám vždy na rovinu.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════ KONTAKT ═══ -->
+    <section class="kontakt" id="kontakt" aria-label="Kontakt">
+
+      <!-- Dark CTA band -->
+      <div class="kontakt__cta-band">
+        <div class="container">
+          <h2 class="kontakt__cta-heading">Začněme spolu.</h2>
+          <p class="kontakt__cta-text">Nemusíte mít nic připraveného&nbsp;— stačí přání mít web.</p>
+        </div>
+      </div>
+
+      <!-- Contact grid -->
+      <div class="kontakt__body">
+        <div class="container">
+          <div class="kontakt__inner">
+
+            <div class="kontakt__info reveal">
+              <span class="section-label">kontakt</span>
+              <h3 class="kontakt__info-heading">Napište mi,<br>ozvu se do 24&nbsp;hodin</h3>
+              <ul class="kontakt__details" aria-label="Kontaktní údaje">
+                <li>
+                  <span class="kontakt__icon" aria-hidden="true">✉</span>
+                  <a href="mailto:veronika@ukazsewebem.cz">veronika@ukazsewebem.cz</a>
+                </li>
+                <li>
+                  <span class="kontakt__icon" aria-hidden="true">✆</span>
+                  <a href="tel:+420724267948">+420 724 267 948</a>
+                </li>
+                <li>
+                  <span class="kontakt__icon" aria-hidden="true">◎</span>
+                  Česká republika (online schůzky)
+                </li>
+              </ul>
+            </div>
+
+            <div class="kontakt__form-wrap reveal">
+              <form class="kontakt__form" id="contact-form" action="https://formspree.io/f/DOPLNIT" method="POST" novalidate aria-label="Kontaktní formulář">
+                <div class="form__group">
+                  <label for="name" class="form__label">Jméno</label>
+                  <input type="text" id="name" name="name" class="form__input" required autocomplete="name" placeholder="Vaše jméno" />
+                </div>
+                <div class="form__group">
+                  <label for="email" class="form__label">E-mail</label>
+                  <input type="email" id="email" name="email" class="form__input" required autocomplete="email" placeholder="vas@email.cz" />
+                </div>
+                <div class="form__group">
+                  <label for="service" class="form__label">Jaká služba vás zajímá?</label>
+                  <select id="service" name="service" class="form__select">
+                    <option value="">Vyberte možnost…</option>
+                    <option value="Webová vizitka">Webová vizitka (do 10 000 Kč)</option>
+                    <option value="Klasický web">Klasický web (od 15 000 Kč)</option>
+                    <option value="Na klíč">Na klíč (od 30 000 Kč)</option>
+                    <option value="Lokální dohledatelnost">Lokální dohledatelnost (doplněk)</option>
+                    <option value="Nevím">Nevím — poraďte mi</option>
+                  </select>
+                </div>
+                <div class="form__group">
+                  <label for="message" class="form__label">Zpráva</label>
+                  <textarea id="message" name="message" class="form__textarea" rows="4" placeholder="Čím se zabýváte a co byste od webu chtěli?"></textarea>
+                </div>
+                <input type="hidden" name="_subject" value="Nová zpráva z ukazsewebem.cz" />
+                <button type="submit" class="btn btn--amber btn--full" id="form-submit">Odeslat zprávu&nbsp;→</button>
+                <div class="form__success" id="form-success" aria-live="polite" hidden>
+                  <strong>Zpráva odeslána!</strong> Ozvu se do 24 hodin.
+                </div>
+                <div class="form__error" id="form-error" aria-live="polite" hidden>
+                  Nepodařilo se odeslat. Zkuste to prosím znovu nebo napište přímo na <a href="mailto:veronika@ukazsewebem.cz">veronika@ukazsewebem.cz</a>.
+                </div>
+              </form>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- ═══════════════════════════════════════════ FOOTER ═══ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__inner">
+        <div class="footer__brand">
+          <span class="footer__logo">ukaž se webem</span>
+          <p class="footer__tagline">pro živnostníky, malé firmy a srdcové projekty</p>
+        </div>
+        <nav class="footer__nav" aria-label="Patičkové menu">
+          <a href="#ukazky">Ukázky</a>
+          <a href="#sluzby">Služby</a>
+          <a href="#o-mne">O mně</a>
+          <a href="#kontakt">Kontakt</a>
+        </nav>
+        <div class="footer__contact">
+          <a href="mailto:veronika@ukazsewebem.cz">veronika@ukazsewebem.cz</a>
+          <a href="tel:+420724267948">+420 724 267 948</a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© 2025 ukaž se webem · Ing. Veronika Kežlínková · IČO: 06298702</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
